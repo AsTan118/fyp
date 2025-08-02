@@ -1,0 +1,17 @@
+# Python virtual environment
+venv/
+
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# macOS junk (if you switch to mac)
+.DS_Store
+
+# VSCode config (optional)
+.vscode/
+
+# Python cache files
+__pycache__/
